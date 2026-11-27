@@ -2,8 +2,6 @@
 
 > **By: Thialy Silva** · Bolos decorados, doces gourmet e salgados artesanais sob encomenda.
 
-Landing page de página única desenvolvida em **HTML5, CSS3 e JavaScript puro** (sem dependências externas, além das fontes do Google Fonts), pensada para ser leve, responsiva, acessível e pronta para publicação no GitHub Pages.
-
 ---
 
 ## Prévia dos produtos
@@ -11,21 +9,6 @@ Landing page de página única desenvolvida em **HTML5, CSS3 e JavaScript puro**
 | Bolos decorados | Docinhos | Trufas artesanais | Salgados |
 | :---: | :---: | :---: | :---: |
 | ![Bolo decorado rosa com laços vermelhos e corações](imagens/bolo-rosa-lacos.jpg) | ![Brigadeiro tradicional, brigadeiro branco e brigadeiro de Ninho](imagens/docinhos-brigadeiros.jpg) | ![Trufas artesanais brancas, rosa e em formato de coração](imagens/trufas-artesanais.jpg) | ![Empadinhas, coxinhas e canudinhos recheados](imagens/salgados-mistos.jpg) |
-
----
-
-## O que tem no site
-
-- **Identidade visual própria:** paleta rosa-framboesa (`#dc4c70`), rosa-claro (`#ffd0d9`) e branco, com suporte automático a **modo claro e modo escuro** (`prefers-color-scheme`) e tipografia *Lobster Two* + *Nunito*.
-- **Selo/Logo em SVG:** borda ondulada desenhada dinamicamente via JavaScript e texto escalável em unidades `cqw`.
-- **Cardápio interativo com fotos reais:**
-  - Filtro por categorias (*Tudo*, *Doces*, *Salgados*).
-  - Miniaturas clicáveis nos itens com múltiplas fotos (*Bolos decorados*, *Docinhos* e *Salgados*).
-  - Visualizador ampliado (**lightbox**) com navegação por botões e teclado (`Esc`, `←`, `→`).
-- **Monte o seu bolo:** opções de massas, recheios, tamanhos (Aro 14 ao Aro 20) e valores.
-- **Como encomendar & FAQ:** passo a passo, regra de **50% de adiantamento** para reserva de data e perguntas frequentes.
-- **Contato direto pelo WhatsApp:** botões de chamada distribuídos pela página e botão flutuante.
-- **Acessibilidade:** `lang="pt-BR"`, foco visível (`:focus-visible`), atributos ARIA e respeito a `prefers-reduced-motion`.
 
 ---
 
@@ -51,54 +34,6 @@ Landing page de página única desenvolvida em **HTML5, CSS3 e JavaScript puro**
 
 > **Agendamento:** 50% de adiantamento como garantia da data.
 
----
-
-## Estrutura do projeto
-
-```text
-tet-gourmet-projeto/
-├── index.html      # Página completa (HTML, CSS e JS)
-├── imagens/        # Fotos otimizadas dos bolos, doces e salgados (18 arquivos .jpg)
-├── CONTEXTO.md     # Notas do projeto, identidade visual e pendências
-└── README.md       # Documentação do repositório
-```
-
----
-
-## Como visualizar localmente
-
-Por ser um projeto estático sem processo de build, você pode:
-
-1. Abrir o arquivo `index.html` diretamente no navegador, **ou**
-2. Subir um servidor local simples na pasta do projeto:
-
-```bash
-python -m http.server 8000
-```
-
-Depois acesse `http://localhost:8000` no navegador.
-
----
-
-## Configuração antes de publicar
-
-Antes de divulgar o site, lembre-se de conferir as pendências listadas em [CONTEXTO.md](CONTEXTO.md), especialmente:
-
-1. Trocar o número fictício no final do `index.html`:
-   ```js
-   var WHATSAPP = "5500000000000"; // DDI + DDD + número (apenas dígitos)
-   ```
-2. Confirmar as políticas de entrega/retirada e prazos nas *Dúvidas frequentes*.
-3. Adicionar fotos de *Bem-casado* e *Surpresa de Uva* na pasta `imagens/` assim que estiverem disponíveis.
-
----
-
-## Tecnologias
-
-- HTML5 semântico
-- CSS3 (Grid, Flexbox, Container Queries `cqw`, Custom Properties, Dark Mode)
-- JavaScript Vanilla (DOM, IntersectionObserver, Lightbox acessível)
-- Google Fonts (*Lobster Two* e *Nunito*)
 
 ---
 
